@@ -124,3 +124,7 @@ h1, h2, h3, summary { text-wrap: balance; }
   .langs a { padding: 5px 8px; }
   .card { padding: 18px 16px; }
 }
+
+/* App Store button */
+.store { display: inline-block; margin-top: 18px; padding: 11px 22px; border-radius: 999px; background: var(--brand); color: #fff; font-weight: 600; text-decoration: none; }
+.store:hover { filter: brightness(1.08); }
