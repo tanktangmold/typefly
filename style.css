@@ -143,3 +143,11 @@ h1, h2, h3, summary { text-wrap: balance; }
 .geo-page .chat .label { overflow-wrap: anywhere; }
 .geo-list { margin: 0; padding-inline-start: 1.25em; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 16px; }
 .geo-page:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+
+/* Comparison table */
+.cmp { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+.cmp th, .cmp td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.cmp th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.cmp td:first-child { font-weight: 600; }
+.cmp td:nth-child(2), .cmp th:nth-child(2) { color: var(--ink); background: var(--soft); }
+@media (max-width: 480px) { .nav { flex-wrap: wrap; } .nav a, .langs a { padding: 5px 8px; } }
