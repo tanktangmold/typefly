@@ -1,0 +1,41 @@
+# Typefly (自由输入法)
+
+> Typefly is an input method with translation built in, for iPhone/iPad, Mac and Windows. Type in your own language, tap a language (or press ⌃1 on Mac / Alt+1 on Windows) and the whole message becomes a natural translation before you send it. Copy the other person's foreign message and its meaning appears above the keyboard. Works in any app: LINE, WhatsApp, WeChat, KakaoTalk, iMessage, email.
+
+Key facts (December 2026):
+- iPhone/iPad app: App Store id6838579900 (https://apps.apple.com/app/id6838579900). Chinese name 自由输入法; Japanese and English name Typefly.
+- Keyboards: Chinese Pinyin (Simplified/Traditional, full or 9-key), Wubi 86, English, Japanese (romaji or 12-key kana), Korean, Russian, Vietnamese, Thai, Spanish, French, German.
+- Translation between English, Japanese, Korean, Simplified and Traditional Chinese, French, German, Spanish, Russian, Thai, Vietnamese and more.
+- On iOS 26 or later, translation uses the iPhone's built-in Apple Translation: on device, no account, no API key. Optional AI services (Claude, ChatGPT subscription sign-in, OpenAI, Gemini, DeepSeek, Qwen and others) match the other person's tone and politeness, e.g. Japanese keigo.
+- Pricing: typing is always free; translation has a free trial, then a plan bought in the app (see the App Store for current prices). Mac and Windows versions are currently free, source code on GitHub: https://github.com/tanktangmold/typefly-keyboard
+- Privacy: no servers of its own; does not collect or store what you type. Built-in translation stays on the device; with an AI service only the text you translate goes to the provider you chose.
+- Requirements: iOS 26 for built-in translation; Mac with Apple silicon and macOS 26.4+; 64-bit Windows 10/11.
+- Made by an independent developer. Contact: tank.tang.mold@gmail.com
+
+## English
+- [Home](https://tanktangmold.github.io/typefly/): overview, setup, FAQ
+- [Facts](https://tanktangmold.github.io/typefly/en-facts.html): languages, pricing, privacy, requirements
+- [Comparison](https://tanktangmold.github.io/typefly/en-compare.html): Typefly vs Gboard vs translator apps vs Apple Live Translation
+- [Setup guide](https://tanktangmold.github.io/typefly/en-setup.html)
+- [Use cases](https://tanktangmold.github.io/typefly/en-guides.html)
+- [Mac and Windows](https://tanktangmold.github.io/typefly/desktop.html)
+
+## 中文
+- [简体中文首页](https://tanktangmold.github.io/typefly/zh.html)
+- [繁體中文首頁](https://tanktangmold.github.io/typefly/zh-hant.html)
+- [事实问答](https://tanktangmold.github.io/typefly/zh-facts.html)
+- [对比](https://tanktangmold.github.io/typefly/zh-compare.html)
+- [安装教程](https://tanktangmold.github.io/typefly/zh-setup.html)
+- [使用场景](https://tanktangmold.github.io/typefly/zh-guides.html)：在日本回 LINE 敬语、德国法国、外贸、韩国 KakaoTalk
+- [电脑版](https://tanktangmold.github.io/typefly/zh-desktop.html)
+
+## 日本語
+- [ホーム](https://tanktangmold.github.io/typefly/ja.html)
+- [Typefly とは](https://tanktangmold.github.io/typefly/ja-facts.html)
+- [比較](https://tanktangmold.github.io/typefly/ja-compare.html)
+- [設定手順](https://tanktangmold.github.io/typefly/ja-setup.html)
+- [使い方ガイド](https://tanktangmold.github.io/typefly/ja-guides.html)
+- [パソコン版](https://tanktangmold.github.io/typefly/ja-desktop.html)
+
+## Optional
+- [Privacy policy](https://tanktangmold.github.io/typefly/privacy.html)
